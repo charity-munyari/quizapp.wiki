@@ -6,3 +6,5 @@ SCOPE
 The main purpose of this project is to facilitate a user friendly environment for all users and reduces manual  effort. My aim is to develop an application for the users in which a user can attempt his/her choice.
 RISKS
 Student may have option to select meets their level of knowledge and interest. The application is free no cost. Beneficial to student who cannot study in class.     
+![Untitled (1)](https://github.com/charity-munyari/quizapp/assets/125880019/d495925b-995b-4263-84ec-887fd03dc06e)
+![Untitled](https://github.com/charity-munyari/quizapp/assets/125880019/7c58adde-b569-4eae-b625-613b60570958)
