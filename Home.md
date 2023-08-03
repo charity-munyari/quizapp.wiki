@@ -1,0 +1,8 @@
+QUIZ APP
+Quiz app is a collection of number of different types of quizzes like games and sports. A user can play the entire quiz and can attempt any of the one. There will be limited number of questions and for correct answer user will get a credit score. User can see answers as well as can ask a query related to it.
+PROBLEM
+The problem the app is trying to address is that many application available on internet provide less understanding between users and the application like user solving query, providing proper answers and uploading user questions.
+SCOPE
+The main purpose of this project is to facilitate a user friendly environment for all users and reduces manual  effort. My aim is to develop an application for the users in which a user can attempt his/her choice.
+RISKS
+Student may have option to select meets their level of knowledge and interest. The application is free no cost. Beneficial to student who cannot study in class.     
